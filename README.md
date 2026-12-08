@@ -40,7 +40,7 @@
 | 현지 날짜 | 후보 시간 | 선착장 | 온라인 예매 |
 |---|---|---|---|
 | 12/19 푸켓 → 피피 | 13:30 → 15:30 | 라싸다 선착장 → 피피돈 톤사이 선착장 | [Andaman Wave Master 공식 예매](https://www.andamanwavemaster.com/booking/availability.html?rou_from_id=1&rou_to_id=3&checktrip=oneway&checkin=2026-12-19&adults=2&children=0&infant=0&classify_id=1&chktypeticket=Ferry) |
-| 12/21 피피 → 꼬란타 | 11:00 → 11:30 | 톤사이 선착장 → 살라단 선착장 | [Bundhaya · SmartEnPlus 예매](https://www.smartenplus.co.th/trips/detail/koh-phi-phi-to-koh-lanta-1357) |
+| 12/21 피피 → 꼬란타 | 15:30 → 16:00 | 톤사이 선착장 → 살라단 선착장 | [Bundhaya · SmartEnPlus 예매](https://www.smartenplus.co.th/trips/detail/koh-phi-phi-to-koh-lanta-1358) |
 | 12/23 꼬란타 → 푸켓 | 13:00 → 14:30 | 살라단 선착장 → 라싸다 선착장 | [Bundhaya · SmartEnPlus 예매](https://www.smartenplus.co.th/trips/detail/saladan-pier-koh-lanta-to-phuket-677) |
 
 12/8 조회한 시간입니다. 21·23일 편은 판매 시간표에서 확인했습니다. 예매 시 날짜별 좌석·최종 요금·수하물·체크인 조건을 확인합니다. [공개 일정의 배편 섹션](https://ssapo.github.io/phuket-trip/#ferries)에 선착장 지도와 비교 링크가 있습니다.
