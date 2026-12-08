@@ -1,4 +1,4 @@
-# 안다만 여행 일정 · 2026.12.18–29
+# 안다만 여행 일정 · 2026.12.18–30
 
 공유받는 사람이 모바일과 데스크톱에서 보는 정적 여행 일정 웹페이지입니다.
 
@@ -30,10 +30,22 @@
 - 21→23 꼬란타 숙소는 Twin Lotus Resort(끌롱다오 해변)로 예약 완료.
 - 23→24 찰롱 숙소는 The One Cozy Vacation Residence로 예약 완료. 체크인 23일 15:00부터, 체크아웃 24일 12:00까지(태국 현지 시각).
 - 28→29 나이양 숙소는 L'esprit de Naiyang Beach Resort로 예약 완료. 체크인 28일 14:00부터, 체크아웃 29일 12:00까지(태국 현지 시각).
-- 나머지 배편과 호텔은 예약 완료로 표시하지 않았습니다.
+- 섬 이동 배편 세 구간은 후보편입니다. 18→19 첫날 푸켓 숙소는 미정입니다.
 - 22일 다이빙 2–3회는 상품과 출항 확인이 필요합니다.
-- 24일 픽업/승선과 28일 마지막 다이빙/하선 시각, 29일 항공편 시각은 미확정입니다.
-- 28일 마지막 다이빙과 29일 새벽 비행의 간격 확인이 우선입니다.
+- 24일 픽업과 28일 마지막 다이빙 종료·하선 시각은 선사에 확인해야 합니다.
+- 귀국편은 12/29 22:55 푸켓 출발, 12/30 06:40 인천 도착 일정입니다. 비행 전 간격은 28일 실제 마지막 다이빙 종료 시각으로 확인합니다.
+
+## 섬 이동 배편과 출발 전 준비
+
+| 현지 날짜 | 후보 시간 | 선착장 | 온라인 예매 |
+|---|---|---|---|
+| 12/19 푸켓 → 피피 | 13:30 → 15:30 | 라싸다 선착장 → 피피돈 톤사이 선착장 | [Andaman Wave Master 공식 예매](https://www.andamanwavemaster.com/booking/availability.html?rou_from_id=1&rou_to_id=3&checktrip=oneway&checkin=2026-12-19&adults=2&children=0&infant=0&classify_id=1&chktypeticket=Ferry) |
+| 12/21 피피 → 꼬란타 | 11:00 → 11:30 | 톤사이 선착장 → 살라단 선착장 | [Bundhaya · SmartEnPlus 예매](https://www.smartenplus.co.th/trips/detail/koh-phi-phi-to-koh-lanta-1357) |
+| 12/23 꼬란타 → 푸켓 | 13:00 → 14:30 | 살라단 선착장 → 라싸다 선착장 | [Bundhaya · SmartEnPlus 예매](https://www.smartenplus.co.th/trips/detail/saladan-pier-koh-lanta-to-phuket-677) |
+
+12/8 조회한 시간입니다. 21·23일 편은 판매 시간표에서 확인했습니다. 예매 시 날짜별 좌석·최종 요금·수하물·체크인 조건을 확인합니다. [공개 일정의 배편 섹션](https://ssapo.github.io/phuket-trip/#ferries)에 선착장 지도와 비교 링크가 있습니다.
+
+12/18 푸켓 도착 전 [태국 이민국 TDAC](https://tdac.immigration.go.th/arrival-card/#/home)를 무료 제출하고 QR을 저장합니다. 권장 작성일은 12/16–17이며, 첫날 숙소 영문 주소가 필요합니다. 앱·입국 서류·다이빙 장비는 [공개 일정의 준비물](https://ssapo.github.io/phuket-trip/#preparation)에서 확인합니다.
 
 ## 18→19 숙소 후보 (12/18 체크인 → 12/19 체크아웃, 성인 2명 1실)
 
