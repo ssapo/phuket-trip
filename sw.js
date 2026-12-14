@@ -14,7 +14,11 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener('fetch',event=>{
  const req=event.request,url=new URL(req.url);
- if(req.method!=='GET'||!url.href.startsWith(root)||url.search)return;
+ if(req.method!=='GET'||!url.href.startsWith(root))return;
+ // All calendar, map and reservation links use the same offline document.
+ url.hash='';
+ if(req.mode==='navigate')url.search='';
+ if(url.search)return;
  const key=url.href===root+'index.html'?root:url.href;
  if(!assets.includes(key))return;
  const fresh=(async()=>{
