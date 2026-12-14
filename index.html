@@ -2,11 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="trip-version" content="2026-12-14-03">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="trip-version" content="2026-12-14-04">
 <meta name="description" content="2026년 12월 18–30일 푸켓·피피·꼬란타·시밀란 여행 일정. 숙박, 이동, 다이빙 일정을 한눈에.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#103f46">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./wave-192.png">
+<link rel="icon" href="./wave-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>12월 푸켓 여행</title>
 <style>
 :root{--ink:#173b40;--muted:#526e70;--paper:#f6f5ee;--line:#d9e2dd;--sea:#0e686e;--sand:#e5be76;--warm:#fcf0d9;--radius:20px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.65}button,a{touch-action:manipulation}a{color:var(--sea)}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #d69833;outline-offset:4px}.skip{position:absolute;left:12px;top:-100px;z-index:5;background:white;padding:10px}.skip:focus{top:10px}.wrap{max-width:1100px;margin:auto;padding:0 28px}.top{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:22px;gap:16px}.brand{font-weight:800;font-size:13px;letter-spacing:2px}.top button{border:1px solid var(--line);background:transparent;padding:8px 16px;border-radius:30px;font-size:13px}.hero{position:relative;overflow:hidden;background:#103f46;color:#fff;border-radius:28px;padding:44px 42px;margin-bottom:25px}.hero:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #82b4b035;border-radius:50%;right:-90px;top:-150px;box-shadow:0 0 0 48px #82b4b015,0 0 0 96px #82b4b010;pointer-events:none}.eyebrow{font-size:12px;letter-spacing:2px;color:#c1d8d1;font-weight:600}.hero h1{font-size:clamp(32px,5vw,56px);letter-spacing:-2px;line-height:1.18;margin:20px 0 16px}.hero p{color:#c9dfd9;font-size:15px;margin:0}.hero .date{margin-top:30px;color:#ecd3a0;font-size:17px;letter-spacing:1px}.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.facts span{border:1px solid #53777b;border-radius:30px;padding:5px 12px;font-size:12px;color:#e0eeea}.route{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;margin-bottom:24px}.route div{padding:18px 16px;border-right:1px solid var(--line)}.route div:last-child{border:0}.route small{display:block;font-size:11px;color:var(--muted)}.route strong{display:block;font-size:17px;margin:4px 0}.route span{font-size:12px;color:var(--sea)}.notice{border-left:3px solid #c78e2e;background:var(--warm);padding:17px 20px;margin:0 0 32px;border-radius:0 12px 12px 0;font-size:13px}.notice strong{display:block;font-size:15px;margin-bottom:4px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:30px;align-items:start}.section-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:14px}.section-top h2{font-size:23px;margin:0;letter-spacing:-.5px}.section-top span{font-size:11px;color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:23px}.filters button{border:1px solid var(--line);background:transparent;border-radius:30px;padding:7px 15px;font-size:12px;color:var(--muted)}.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}.day{position:relative;display:grid;grid-template-columns:47px minmax(0,1fr);gap:14px;margin-bottom:21px}.day[hidden]{display:none}.day:before{content:"";position:absolute;left:23px;top:60px;bottom:-22px;width:1px;background:var(--line)}.day:last-child:before{display:none}.number{font-size:24px;line-height:1.1;text-align:center;font-weight:750;padding-top:12px}.number small{display:block;font-size:10px;margin-top:6px;color:var(--muted);font-weight:500}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:20px 22px;min-width:0}.card header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:15px}.card h3{font-size:18px;margin:0;letter-spacing:-.4px}.tag{font-size:10px;padding:3px 8px;border-radius:20px;white-space:nowrap;background:#eff2ef;color:var(--muted)}.tag.dive{background:#e0f1ef;color:#12635d}.tag.move{background:#f7eddb;color:#795f30}.events{margin:0;padding:0;list-style:none}.events li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;margin:11px 0;font-size:13px}.events time{font-size:12px;color:var(--sea);font-weight:700;white-space:normal}.events p{margin:0}.events small{display:block;font-size:11px;color:var(--muted);margin-top:3px}.stay{border-top:1px solid #edf0eb;margin-top:16px;padding-top:12px;font-size:12px;display:flex;gap:9px;align-items:baseline}.stay b{font-size:10px;color:var(--muted);font-weight:500}.stay span{font-weight:650}.side{position:sticky;top:20px}.panel{border:1px solid var(--line);border-radius:17px;padding:20px;background:#eeefe6;margin-bottom:16px}.panel h2{font-size:15px;margin:0 0 16px}.booking{display:grid;grid-template-columns:82px 1fr;gap:10px;font-size:12px;margin:12px 0}.booking span{color:var(--muted)}.panel p{font-size:12px;color:var(--muted);margin:12px 0 0}.checks{padding-left:17px;font-size:12px}.checks li{margin-bottom:10px}.sources{font-size:11px}.sources a{display:block;margin:9px 0}.footer{margin-top:44px;border-top:1px solid var(--line);padding:23px 0 34px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:30px;font-size:13px;z-index:10;max-width:90vw;text-align:center}.toast:empty{display:none}.fallback{padding:22px;border:1px solid var(--line);background:white}#copyFallback{margin-top:12px}#copyFallback input{width:100%;padding:10px;font:inherit;border:1px solid var(--line);border-radius:8px}@media(max-width:820px){.layout{grid-template-columns:1fr}.side{position:static;display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{margin:0}.sources{grid-column:1/-1}.sources a{display:inline-block;margin-right:12px}.route div{padding:13px 10px}.route strong{font-size:15px}}@media(max-width:520px){.wrap{padding:0 18px}.top{padding-top:19px;padding-bottom:17px}.brand{font-size:11px}.hero{padding:30px 25px;border-radius:22px}.hero h1{letter-spacing:-1.4px}.hero p{font-size:13px}.route{grid-template-columns:repeat(3,1fr)}.route div{border-bottom:1px solid var(--line)}.route div:nth-child(3){border-right:0}.route div:nth-child(4){border-bottom:0}.route div:last-child{grid-column:span 2}.section-top{display:block}.section-top span{display:block;margin-top:3px}.day{grid-template-columns:35px minmax(0,1fr);gap:9px}.day:before{left:17px}.number{font-size:22px}.card{padding:17px 16px}.card header{gap:6px}.card h3{font-size:16px}.events li{grid-template-columns:1fr;gap:2px;margin:13px 0}.events time{font-size:11px}.side{grid-template-columns:1fr}.footer{display:block}.footer span{display:block;margin-top:5px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white}.wrap{max-width:none;padding:0}.top button,.filters,.toast,#copyFallback{display:none}.hero{color:#173b40;background:#edf3ef;padding:20px}.hero p,.hero .date,.eyebrow,.facts span{color:#173b40}.hero h1{font-size:30px;margin:10px 0}.hero:after{display:none}.layout{display:block}.side{position:static;display:block}.day{break-inside:avoid}.day[hidden]{display:grid}.panel{break-inside:avoid}.footer{margin-top:15px}}
@@ -102,14 +106,155 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 @media print{.return,#dates,.quick,.map-btn,#saveState{display:none}.board{display:block}.focus{display:none}.priorities{break-inside:avoid}}
 
 .board.solo{grid-template-columns:1fr}#tonight[hidden]{display:none}.side{position:static}.return{position:fixed;bottom:14px;right:14px;margin:0}.task a:hover{text-decoration:underline}.focus a:focus-visible{outline-color:#ffdfa0}
+
+/* Travel mode */
+:root{--deep:#073b46;--aqua:#08736f;--shadow:0 6px 22px #14393809;--pad:env(safe-area-inset-bottom,0px)}
+body{padding-bottom:calc(96px + var(--pad));background:#f4f6f2;color:#122f38}
+html{scroll-padding-bottom:88px}
+[hidden]{display:none!important}
+svg.i{width:19px;height:19px;vertical-align:middle;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#travel,#dock,.switcher,.plan-tools{font-variant-numeric:tabular-nums;line-height:1.5;letter-spacing:-.3px}
+#travel{max-width:1040px;margin:auto;padding:0 24px}
+#travel h1,#travel h2,#travel h3,#travel p{margin:0}
+#travel a,.switcher,#dock a,.plan-tools a{text-decoration:none}
+#travel button,.plan-tools button{color:inherit}
+#dock{position:fixed;z-index:8;bottom:0;left:0;right:0;background:#fffffff7;border-top:1px solid #dce7e3;padding-bottom:var(--pad);box-shadow:0 -8px 24px #0b414705;backdrop-filter:blur(10px)}
+#dock>div{max-width:660px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr)}
+#dock a{display:flex;flex-direction:column;align-items:center;gap:4px;justify-content:center;font-size:12px;color:#50676c;font-weight:600;padding:9px 0 8px;position:relative}
+#dock svg{height:22px;width:22px}
+#dock a[aria-current]{color:var(--aqua);font-weight:800}
+#dock a[aria-current]::before{content:'';width:40%;height:3px;background:var(--aqua);position:absolute;top:0;border-radius:0 0 4px 4px}
+#back,.toast{bottom:calc(80px + var(--pad))}
+.switcher,.plan-tools,.appHead,.bar,.controls,.btn,.labelled,.heading,.rowGroup,.navDay,.marquee,.panelHead{display:flex;align-items:center}
+.switcher{position:relative;isolation:isolate;background:var(--deep);color:white;border-radius:16px;overflow:hidden;justify-content:space-between;padding:15px 20px;min-height:96px;margin-bottom:12px}
+.switcher strong{font-size:19px;display:block}
+.switcher small{display:block;color:#caf5e9;font-size:13px;margin-top:4px}
+.switcher .seascape{height:220%;top:-59%;width:auto}
+.switcher .btn{border-radius:24px;border:0;background:white;color:var(--deep);font-size:13px;padding:0 14px}
+.plan-tools,.appHead,.bar,.navDay,.heading,.panelHead,.marquee{justify-content:space-between;gap:10px}
+.plan-tools{margin-bottom:12px;font-size:13px}
+#travel .appHead{padding:21px 0 16px}
+.brandmark{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--deep);font-size:19px;letter-spacing:-.7px}
+.brandmark svg{width:32px;height:32px;padding:5px;border-radius:11px;background:#087572;color:#fff}
+#sync,.muted,.timepair,.plan-tools small{color:#516d73;font-size:12px}
+#sync{font-weight:650}
+#sync:before{content:'●';font-size:10px;color:#159880;margin-right:5px}
+#sync.warn:before{color:#d28832}
+.navDay{margin:0 0 14px}
+.navDay strong{font-size:17px;letter-spacing:-.5px}
+.navDay .selector{display:flex;align-items:center;gap:12px}
+.navDay a,.navDay .edge{display:grid;place-items:center;color:var(--deep);background:white;border-radius:50%;width:38px;height:38px;border:1px solid var(--line)}
+.navDay .edge{opacity:.35}
+.timepair{text-align:right;line-height:1.6}
+.timepair b{display:block;color:var(--deep);font-size:14px}
+.heroTravel,.switcher{background:#063b46}
+.seascape{height:100%;width:auto;position:absolute;top:0;right:0;z-index:-1;pointer-events:none}
+.heroTravel{position:relative;isolation:isolate;overflow:hidden;border-radius:23px;color:white;padding:26px 28px;min-height:228px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:13px;font-weight:650;color:#dbf8f2}
+.sun{display:inline-block;background:#ffdf9f;color:#503611;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800}
+#travel .heroTravel h1{font-size:clamp(24px,4vw,36px);line-height:1.22;letter-spacing:-1.1px;margin:13px 0 7px;max-width:70%;text-shadow:0 1px 8px #123d4830}
+.heroTravel .bigTime{font-size:30px;font-weight:760;line-height:1.3;color:#acfae2;letter-spacing:-.8px}
+#travel .heroTravel p{font-size:14px;margin-top:5px;color:white;max-width:68%}
+#travel .heroTravel .sub{font-size:13px;font-weight:650;display:block;color:#d8f4f0}
+#travel .heroTravel .bigTime small{font-size:14px;letter-spacing:0;font-weight:600}
+.controls{gap:7px;flex-wrap:wrap;margin:12px 0}
+.btn,.plan-tools button{cursor:pointer;gap:6px;justify-content:center;min-height:42px;border:1px solid #d7e3df;background:white;color:var(--deep);border-radius:12px;font-size:13px;font-weight:700;padding:8px 13px;line-height:1.4;display:inline-flex;align-items:center}
+.btn:active,#dock a:active,.switcher:active{transform:translateY(1px)}
+.controls .btn{flex:1 0 auto}
+.controls .btn:first-child,.btn.main{background:var(--aqua);border-color:var(--aqua);color:#fff!important}
+.box,.memo,.spot{border:1px solid #dce6e1;border-radius:18px;padding:18px;background:white;box-shadow:var(--shadow);min-width:0}
+.memo{background:#fff2d9;border-color:#f1deba;color:#644117;line-height:1.65;font-size:14px;box-shadow:none;padding:14px 17px;margin:12px 0}
+.memo a{color:#673e12;text-decoration:underline!important;font-weight:750}
+.memo b{display:block;margin-bottom:2px}
+#travel .heading{margin:20px 0 14px}
+#travel .heading h1{font-size:25px;letter-spacing:-1px}
+.heading p,.box p,.spot p,.bookRow p,.fine{font-size:13px;color:#526971;line-height:1.6}
+#travel h2{font-size:18px;letter-spacing:-.55px;line-height:1.4}
+#travel h3{font-size:16px;line-height:1.4}
+#travel .labelled{gap:7px;font-size:13px;font-weight:700;color:var(--aqua);margin-bottom:7px}
+#travel .box p,#travel .spot p{margin:5px 0}
+#travel .rows{display:grid;grid-template-columns:1.28fr 1fr;gap:15px;align-items:start;margin:14px 0}
+#travel .stack{display:grid;gap:12px;min-width:0}
+.panelHead a,.heading a{font-size:13px;font-weight:700}
+.rowGroup{gap:7px;flex-wrap:wrap;margin-top:11px}
+.rowGroup .btn{min-height:39px;padding:7px 10px;font-size:13px}
+#travel .lineup{list-style:none;padding:0;margin:12px 0 0}
+.lineup li{display:grid;grid-template-columns:103px 1fr;gap:15px;position:relative;padding:13px 0 13px 15px;border-top:1px solid #edf1ef}
+.lineup li:last-child{padding-bottom:1px}
+.lineup li:before{position:absolute;content:'';left:0;top:20px;width:7px;height:7px;border-radius:50%;background:#b5cdc9}
+.lineup li.next:before{background:#0a8372;box-shadow:0 0 0 4px #e1f6ec}
+.lineup li.next strong,.lineup li.next time{color:#007467}
+.lineup li strong,.lineup li time{font-weight:700;font-size:14px}
+.lineup li time{font-weight:780}
+.lineup small,.bookRow small{display:block;color:var(--muted);font-weight:500;font-size:12px;margin-top:3px}
+#travel .lineup p{font-size:13px;margin:4px 0 0}
+#travel .gridList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+#travel .bookRow{padding:14px 0;border-bottom:1px solid #e3ebe8}
+#travel .bookRow:last-child{padding-bottom:0;border:0}
+#travel .bookRow:first-of-type{padding-top:5px}
+#travel .bookRow b{font-size:15px}
+#travel .spot .status{margin:0 0 8px}
+#travel .spot small{color:var(--muted)}
+#travel .miniJump{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+#travel .miniJump a{min-height:38px;font-size:13px;background:#e2efea;display:flex;align-items:center;text-decoration:none;border-radius:10px;font-weight:650;padding:6px 12px}
+#travel details>summary{font-weight:700;cursor:pointer;font-size:15px;padding:6px 0}
+#travel details>summary::marker{color:var(--aqua)}
+#travel .mapwrap{margin:12px 0}
+#travel .mapwrap>div:first-child{overflow:auto}
+#travel .tripmap{min-width:620px}
+#travel .trip-info{margin:14px 0}
+#travel .task label{min-height:49px;font-size:14px}
+#travel .task a{padding:12px 5px}
+#travel label.upload{position:relative;overflow:hidden}
+.upload:focus-within{outline:3px solid #d69833}
+.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+#travel .localDoc{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:12px 0;font-weight:650;font-size:14px}
+.localDoc button{border:0;background:transparent;font-size:13px;min-height:35px;flex:none}
+#travel [id]{scroll-margin-top:12px}
+#travel .install{font-size:13px;margin-top:15px}
+#travel .task label:has(input:checked){color:#728883}
+@media(max-width:900px){.heroTravel:after,.switcher:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#063b46 0%,#063b46c2 27%,transparent 78%)}.heroTravel .seascape{right:-20px}.switcher .seascape{right:0}.switcher:after{background:linear-gradient(90deg,#063b46 0%,#063b46db 50%,transparent 92%)}}
+@media(max-width:720px){
+#travel{padding:0 14px}#travel .appHead{padding:14px 0}.brandmark{font-size:17px}.brandmark svg{width:30px;height:30px}
+#travel .rows,#travel .gridList{grid-template-columns:minmax(0,1fr);gap:12px}
+#travel .rows .stack{display:contents}.rows .stack .spot{grid-row:1}.rows .tomorrow{grid-row:3}
+.navDay .selector{gap:9px}.navDay strong{font-size:15px}
+.heroTravel{padding:19px;min-height:215px;border-radius:19px}.heroTravel .seascape{height:100%;width:auto;min-width:343px;right:0;top:auto;bottom:0}
+.heroTravel:after{background:linear-gradient(90deg,#063b46ee,#063b4688 47%,transparent 80%),linear-gradient(180deg,#063b4666,transparent 53%)}
+#travel .heroTravel h1{font-size:24px;max-width:74%}.heroTravel .bigTime{font-size:26px}
+#travel .heroTravel p{font-size:13px;max-width:67%}.heroTravel .seascape{object-fit:cover;object-position:right bottom}.heroTravel{background:linear-gradient(#528c96,#11616c)}
+.heroTravel .kicker{gap:6px;font-size:12px}
+#travel .box,#travel .spot{padding:15px}
+.controls .btn{padding:9px 8px;gap:4px}
+.controls svg,.rowGroup svg{width:17px;height:17px}
+.lineup li{grid-template-columns:86px 1fr;gap:10px}
+.switcher{min-height:88px;padding:13px 14px}.switcher strong{font-size:16px}.switcher small{font-size:12px;max-width:190px}
+.switcher .btn{font-size:12px;min-height:38px;padding:0 11px;white-space:nowrap}
+#travel h2{font-size:17px}.plan-tools button{min-height:36px;font-size:12px}
+#travel .navDay .edge,#travel .navDay a{width:36px;height:36px}
+}
+@media(max-width:370px){.navDay strong{font-size:14px}.timepair b{font-size:12px}.navDay .selector{gap:5px}#travel .heroTravel h1{font-size:21px}.heroTravel .bigTime{font-size:24px}.heroTravel{padding:16px}.switcher small{max-width:158px}#travel .kicker{font-size:11px}}
+@media print{body{background:white;padding:0}#travel,#dock,.plan-tools,.switcher,.top button,.toast,#back{display:none!important}#planPane[hidden]{display:block!important}#planPane .layout{display:block}.day[hidden]{display:grid!important}.day{break-inside:avoid}.top{padding-top:0}}
+
+#travel .memo a{white-space:nowrap}
+#travel .heroTravel p{font-weight:570;text-shadow:0 1px 4px #073b46}
+@media(max-width:720px){.heroTravel .seascape{width:100%;height:100%}.heroTravel:after{background:linear-gradient(90deg,#063b46e6,#063b469c 46%,transparent 75%)}.heroTravel .kicker{color:white}.heroTravel .kicker .sun{text-shadow:none}}
+@media(min-width:721px){.heroTravel .seascape{width:auto;height:125%;top:-11%}.heroTravel{min-height:240px}}
+@media(max-width:400px){.switcher small{font-size:11.5px}.rowGroup .btn{padding:7px 8px}}
+@media print{.day[hidden]{display:grid!important}#planPane .filters{display:none}}
 </style>
 </head>
 <body>
+<template id="art"><img class="seascape" alt="" src="data:image/svg+xml,%3Csvg%20width%3D%22540%22%20height%3D%22340%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20540%20340%22%20preserveAspectRatio%3D%22xMaxYMax%20slice%22%20aria-hidden%3D%22true%22%20class%3D%22seascape%22%3E%0A%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22sunSky%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23448995%22%2F%3E%3Cstop%20offset%3D%22.49%22%20stop-color%3D%22%23a8d4c6%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffd49b%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22tide%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%235fcabe%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23189998%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23075568%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22fadeSea%22%3E%3Cstop%20stop-color%3D%22%23063b46%22%2F%3E%3Cstop%20offset%3D%22.32%22%20stop-color%3D%22%23063b46%22%20stop-opacity%3D%22.81%22%2F%3E%3Cstop%20offset%3D%22.79%22%20stop-color%3D%22%23063b46%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%0A%3CradialGradient%20id%3D%22halo%22%3E%3Cstop%20stop-color%3D%22%23ffdd99%22%20stop-opacity%3D%22.8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffe6aa%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%0A%3C%2Fdefs%3E%0A%3Cpath%20fill%3D%22url(%23sunSky)%22%20d%3D%22M0%200H540V219H0Z%22%2F%3E%0A%3Ccircle%20cx%3D%22385%22%20cy%3D%22142%22%20r%3D%22121%22%20fill%3D%22url(%23halo)%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22142%22%20r%3D%2242%22%20fill%3D%22%23fff0bb%22%2F%3E%0A%3Cpath%20d%3D%22M196%20102l56-4%2055%203%2041-1-29%205-77-2zM403%20126l51-5%2052%202-38%205zM250%20150l83-4%2035%205z%22%20fill%3D%22%23fff1d3%22%20opacity%3D%22.58%22%2F%3E%0A%3Cpath%20fill%3D%22%236da39b%22%20d%3D%22M220%20190l46-22%2029%2013%2016-2%2026%2018%209-6%2021%207%2012-10%2025%206%2020-12%2013%201%2040-17%2042%208%2021-8v56H220z%22%2F%3E%0A%3Cpath%20fill%3D%22%2332817e%22%20d%3D%22M0%20110h235l12%2010%209-2%2018%2014%2011%2023%2019%207%206%2022%2026%2012%2038%2011v14H0zM369%20219l19-8%206-13%207-6%2010%201%204-6%2016-1%205-8%206-40%2010-19%207-1%206-13%2018-3%205%208%2012-3%2040-12v126z%22%2F%3E%0A%3Cpath%20fill%3D%22%230c5960%22%20d%3D%22M397%20219l14-8%205-13%2015-5%203-8%2017-8%205-34%209-13%206-20%209-6%2011-3%203-9%206-3%201-16%207-9%206%205%2010-14%2016-2v171z%22%2F%3E%0A%3Cpath%20fill%3D%22%23063f4b%22%20d%3D%22M431%20219l16-13%208-20%2013-5%205-19%207-4%205-43%208-8-1%2044%204%2017%204-18%202-56%208-6%207%2010%204-12%209-37%2010-4v183zM0%2066l189%204%2053%2032%2013%2046%2015%208%206%2020%205-7%2016%2022%2010%202%208%2014%2031%2012H0Z%22%2F%3E%0A%3Cpath%20fill%3D%22url(%23tide)%22%20d%3D%22M0%20218H540V340H0Z%22%2F%3E%0A%3Cpath%20fill%3D%22%230e6269%22%20opacity%3D%22.66%22%20d%3D%22M453%20218h87v76l-28-7%2014-4-52-6%2031-5-32-6%2016-5-32-7%2012-5-28-6%2023-4-45-4%2025-3-41-1z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ffeab6%22%20opacity%3D%22.78%22%20d%3D%22M354%20219h60l-39%204%2049%201-73%202%2044%202-38%203%2049%202-56%202%2055%202-87%201%2063%204-33%205%2056-3-12%205%2050%201-73%204%2039%202-73%208%2047-10-58-1%2042-5-44-3%2037-4-60-4%2056-6-22-4%2031-3z%22%2F%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ddf4e8%22%20opacity%3D%22.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M248%20230h63m-27%2013h17m150%203h25m-9%2011h28m-125%2013h57m-23%206h35m-201%207h61m157%206h53m-75%2016h21m-180%2010h112m68%208h85m-193-21h49m-101-9h52m-88-21h88m164-33h58%22%2F%3E%3C%2Fg%3E%0A%3Cg%20stroke%3D%22%2310535c%22%20stroke-linecap%3D%22round%22%20stroke-width%3D%222.2%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M314%2080q6-1%209%205%204-7%2012-8m-4%2016q4-1%207%203%202-4%207-5m44-37q5-1%2010%205%203-7%2012-9%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate(334%20248)%22%3E%0A%3Cpath%20fill%3D%22%2306424e%22%20opacity%3D%22.6%22%20d%3D%22M4%2037l92%202%2018-5-14%209-20%201%2012%204-52%202-20-5%2013-3z%22%2F%3E%0A%3Cpath%20fill%3D%22%23062f3b%22%20d%3D%22M0%2021q91%2011%20119-10l5-16%204%201-3%2018-6%202q-6%2014-20%2020H19Q8%2034%200%2021z%22%2F%3E%0A%3Cpath%20d%3D%22M8%2026q77%2010%20108-7l-1%204Q89%2037%2012%2029z%22%20fill%3D%22%23ea8450%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23083742%22%20stroke-width%3D%222.5%22%20d%3D%22M20%2026l-4-19h56l3%2019M55%207v18M10%2026L-23%208m37%2018l-39%2010%22%2F%3E%0A%3Cpath%20fill%3D%22%23fcbd71%22%20d%3D%22M11%204L56%202l23%203%202%204-72%201z%22%2F%3E%3Cpath%20fill%3D%22%230b3d46%22%20d%3D%22M8%209h73v3H9zM1%2013h12l3%208H1z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ffd47c%22%20d%3D%22M122%203l14%201-10%205-5-1z%22%2F%3E%3Cpath%20fill%3D%22%23ff885c%22%20d%3D%22M123%206l-8%2023%207-6%204-17z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cpath%20fill%3D%22url(%23fadeSea)%22%20d%3D%22M0%200H540V340H0Z%22%2F%3E%0A%3C%2Fsvg%3E"></template>
+<div id="travel" hidden></div>
+<nav id="dock" aria-label="여행 메뉴"></nav>
+<div id="planPane">
 <a class="skip" href="#schedule">일정으로 바로가기</a>
 <div class="wrap">
 <nav class="top" aria-label="페이지 도구"><h1>12월 푸켓 여행</h1><button type="button" id="share">공유 링크 복사 ↗</button></nav>
 <div id="copyFallback" hidden><label for="shareUrl">아래 주소를 복사해 공유하세요.</label><input id="shareUrl" readonly></div>
 <div class="trip-meta"><span>2026.12.18–12.30</span><span>숙소 예약 완료 · 육상 7박 · 선상 4박 · 기내 1박</span><span>태국은 한국보다 2시간 느려요</span></div>
+<a id="switcher" class="switcher" href="#today"><div><strong id="startText">여행 모드 미리보기</strong><small id="startNote">12월 18일부터 자동으로 열려요</small></div><span class="btn">열어보기 →</span></a>
 <section id="overview" aria-label="여행 한눈에 보기" hidden>
   <div class="board">
     <section class="focus" aria-live="polite" aria-atomic="true">
@@ -163,6 +308,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
   <p class="trip-reminder">예매 화면에서 날짜·좌석·최종 요금·환불 조건을 확인하세요. 확정 바우처에 적힌 선착장과 체크인 카운터가 기준입니다. 다이빙 가방은 수하물 허용량과 추가 요금을 확인하세요.</p>
 </section>
 
+<div class="plan-tools"><small>12.18 – 12.30 · 13일 전체 일정</small><button type="button" id="printAll">일정표 인쇄 / PDF</button></div>
 <div class="layout"><main id="schedule"><div class="section-top"><h2>날짜별 일정</h2><span>현지 시각 기준 · 태국은 한국보다 2시간 느림</span></div><div class="filters" role="group" aria-label="일정 종류"><button data-filter="all" aria-pressed="true">전체 일정</button><button data-filter="move" aria-pressed="false">이동하는 날</button><button data-filter="dive" aria-pressed="false">다이빙</button><button data-filter="rest" aria-pressed="false">섬에서 휴식</button></div><div id="days"></div><noscript><p class="fallback">일정표를 표시하려면 브라우저에서 JavaScript를 켜주세요. 숙박 예약 현황은 아래에서 확인할 수 있어요.</p></noscript></main>
 <aside class="side"><section class="panel" id="hotels"><h2>숙박 예약 현황</h2><div class="booking"><span>12/18–19</span><b>푸켓타운 · 1박 · Laoteng Boutique Hotel · 예약 완료</b></div><div class="booking"><span>12/19–21</span><b>피피 · 2박 · Phi Phi at Pier Hotel · 예약 완료</b></div><div class="booking"><span>12/21–23</span><b>꼬란타 · 2박 · Twin Lotus Resort · 예약 완료</b></div><div class="booking"><span>12/23–24</span><b>찰롱 · 1박 · The One Cozy Vacation Residence · 예약 완료</b></div><div class="booking"><span>12/24–28</span><b>시밀란 · 4박 · Seatopia 리브어보드 · 예약 완료</b></div><div class="booking"><span>12/28–29</span><b>나이양 · 1박 · L'esprit de Naiyang Beach Resort · 예약 완료</b></div><p>29일에는 나이양 숙소 체크아웃 후 짐 보관 또는 레이트 체크아웃을 확인하세요.</p></section><section class="panel" id="late"><h2>푸켓 첫날 · Laoteng Boutique Hotel</h2><div class="booking"><span><a href="https://www.google.com/maps/place/?q=place_id:ChIJfSjT2-ExUDARCJ41yY0yFaM" target="_blank" rel="noopener noreferrer">지도 ↗</a></span><b>183/19 Phangnga Rd, Tambon Talat Yai, Mueang Phuket District, Phuket 83000, Thailand</b></div><div class="booking"><span>12/18–19</span><b>더블룸 1실 · 1박 예약 완료</b></div><p>예약 화면의 체크인 마감은 18:00입니다. 푸켓 도착 예정 시각은 현지 21:25이므로, 야간 입실을 요청해 둔 상태입니다. 아고다에서 숙소 답변과 출입 방법을 확인하세요.</p></section><section class="panel"><h2>꼬란타 숙소 · Twin Lotus Resort</h2><div class="booking"><span><a href="https://www.google.com/maps/place/?q=place_id:ChIJp_P9_78DTjARPRKO_knEWGw" target="_blank" rel="noopener noreferrer">지도 ↗</a></span><b>끌롱다오 해변 앞 · 구글 4.4(1,018)</b></div><div class="booking"><span>이동</span><b>살라단 선착장 직선 약 1.3km · 야시장 가까움</b></div><p>Nice Dive Lanta에 Twin Lotus 픽업을 요청했습니다. 실제 픽업 시각과 장소는 확인이 필요합니다.</p></section><section class="panel"><h2>일정별 확인 사항</h2><ul class="checks"><li><a href="#ferries">19일 출항 시각과 21·23일 배편 예약</a> 확인</li><li>18일 라오텅 야간 체크인 방법 확인</li><li>22일 Nice Dive Lanta · 최종 코스, 추가 인원 확보, 사전 방문과 픽업 확인</li><li>24일 The One Cozy 픽업 시각·장소를 선사에 확인</li><li>28일 실제 다이빙 횟수·종료 시각·하선 후 나이양 숙소 이동 확인</li></ul><p>반복·여러 날의 무감압 다이빙 후 비행은 최소 18시간 간격이 권고됩니다. 일정은 24시간 이상 여유를 두는 방향으로 확인하세요. 감압 다이빙은 더 긴 간격이 필요합니다.</p><p>예: 28일 15:00에 마지막 다이빙을 마치면 29일 22:55 이륙까지 31시간 55분입니다. 15:00은 계산 예시이며, 실제 종료 시각은 선사 확인이 필요합니다.</p></section><section class="panel sources"><h2>운항·다이빙 참고</h2><a href="https://divebooker.com/seatopia-haz472" target="_blank" rel="noopener noreferrer">Seatopia · 시밀란 예시 일정 ↗</a><a href="https://www.spcthailand.com/en/schedule/?location=koh-lanta" target="_blank" rel="noopener noreferrer">꼬란타 → 푸켓 운항표 ↗</a><a href="https://www.nicediveclub.com/en/scuba" target="_blank" rel="noopener noreferrer">Nice Dive Lanta · 공식 다이빙 안내 ↗</a><a href="https://www.rassadapierterminal.com/how-to-get-there.html" target="_blank" rel="noopener noreferrer">공항 → 라싸다 선착장 ↗</a><a href="https://world.dan.org/health-medicine/health-resources/diseases-conditions/flying-after-diving/" target="_blank" rel="noopener noreferrer">DAN · 다이빙 후 비행 지침 ↗</a><p>공개 시간표는 참고용. 여행 날짜의 운항·좌석·예약 확정을 의미하지 않습니다.</p></section></aside></div>
 <section class="trip-info" id="preparation" aria-labelledby="preparation-title">
@@ -199,7 +345,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 </section>
 <section id="route-map" class="mapwrap" aria-label="여정 지도"><div><svg class="tripmap" viewBox="0 0 860 850" role="img" aria-labelledby="mapTitle mapDesc"><title id="mapTitle">여정 개략도</title><desc id="mapDesc">푸켓, 피피, 꼬란타, 시밀란 리브어보드 순서로 도는 12월 18–30일 동선과 날짜별 교통수단·시간을 표시한 개략 지도. 실제 축척과 다름.</desc><defs><symbol id="ic-air" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol><symbol id="ic-car" viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></symbol><symbol id="ic-boat" viewBox="0 0 24 24"><path d="M20 21c-1.39 0-2.78-.47-4-1.32-2.44 1.71-5.56 1.71-8 0C6.78 20.53 5.39 21 4 21H2v2h2c1.38 0 2.74-.35 4-.99 2.52 1.29 5.48 1.29 8 0 1.26.65 2.62.99 4 .99h2v-2h-2zM3.95 19H4c1.6 0 3.02-.88 4-2 .98 1.12 2.4 2 4 2s3.02-.88 4-2c.98 1.12 2.4 2 4 2h.05l1.89-6.68c.08-.26.06-.54-.06-.78s-.34-.42-.6-.5L20 10.62V6c0-1.1-.9-2-2-2h-3V1H9v3H6c-1.1 0-2 .9-2 2v4.62l-1.29.42c-.26.08-.48.26-.6.5s-.15.52-.06.78L3.95 19zM6 6h12v3.97L12 8 6 9.97V6z"/></symbol><symbol id="ic-dive" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.5 9.5C2.5 7.6 4 6 6 6h11c1.9 0 3.5 1.6 3.5 3.5v2.5c0 2.2-1.8 4-4 4h-1.4c-.9 0-1.7-.6-2-1.4l-.3-.8c-.2-.5-.7-.8-1.3-.8s-1.1.3-1.3.8l-.3.8c-.3.8-1.1 1.4-2 1.4H6.5c-2.2 0-4-1.8-4-4V9.5zM5.5 9h4.5v3.5H5.5zM13 9h4.5v3.5H13z"/><path d="M21.6 3h1.4v9.5c0 2.6-1.9 4.9-4.5 5.4l-.3-1.4c1.9-.4 3.4-2.1 3.4-4z"/></symbol><symbol id="ic-live" viewBox="0 0 24 24"><path d="M1.5 14.5h21l-3 5.5h-15z"/><path d="M5 10h13v3.5H5z"/><path d="M7.5 6.5h7.5V9H7.5zM15.5 3.5H17v3h-1.5z"/><path d="M2 21.5c1.4 0 2.6-.5 3.5-1.2.9.7 2.1 1.2 3.5 1.2s2.6-.5 3.5-1.2c.9.7 2.1 1.2 3.5 1.2s2.6-.5 3.5-1.2c.9.7 2.1 1.2 3 1.2V23c-1.1 0-2.2-.3-3-.9-1 .6-2.2.9-3.5.9s-2.5-.3-3.5-.9c-1 .6-2.2.9-3.5.9s-2.5-.3-3.5-.9C4.2 22.7 3.1 23 2 23z"/></symbol></defs><rect width="860" height="850" class="sea"/><line x1="0" y1="142" x2="860" y2="142" class="grid"/><line x1="0" y1="283" x2="860" y2="283" class="grid"/><line x1="0" y1="425" x2="860" y2="425" class="grid"/><line x1="0" y1="567" x2="860" y2="567" class="grid"/><line x1="0" y1="708" x2="860" y2="708" class="grid"/><polygon points="368.0,-6.4 390.4,121.6 380.8,227.2 384.0,304.0 377.6,329.6 393.6,371.2 403.2,419.2 432.0,403.2 470.4,364.8 515.2,403.2 560.0,451.2 592.0,480.0 569.6,505.6 611.2,550.4 643.2,592.0 672.0,633.6 704.0,691.2 729.6,761.6 736.0,851.2 928.0,851.2 928.0,-6.4" class="land"/><polygon points="400.0,441.6 419.2,467.2 438.4,499.2 438.4,531.2 432.0,550.4 419.2,569.6 403.2,582.4 393.6,563.2 390.4,531.2 390.4,499.2 393.6,473.6 396.8,451.2" class="land"/><polygon points="486.4,499.2 496.0,512.0 496.0,544.0 486.4,550.4 480.0,524.8" class="land"/><circle cx="496.0" cy="467.2" r="6" class="land"/><circle cx="550.4" cy="585.6" r="5" class="land"/><circle cx="548.8" cy="608.0" r="3.2" class="land"/><polygon points="633.6,614.4 649.6,620.8 656.0,659.2 649.6,681.6 636.8,675.2 630.4,640.0" class="land"/><circle cx="643.2" cy="598.4" r="5" class="land"/><circle cx="588.8" cy="684.8" r="2.2" class="land"/><circle cx="595.2" cy="691.2" r="2.2" class="land"/><circle cx="593.6" cy="680.0" r="2.2" class="land"/><circle cx="182.4" cy="339.2" r="2.4" class="land"/><circle cx="184.0" cy="332.2" r="2.4" class="land"/><circle cx="185.6" cy="325.1" r="2.4" class="land"/><circle cx="187.2" cy="318.1" r="2.4" class="land"/><circle cx="188.8" cy="311.0" r="2.4" class="land"/><circle cx="190.4" cy="304.0" r="2.4" class="land"/><circle cx="192.0" cy="297.0" r="2.4" class="land"/><circle cx="193.6" cy="289.9" r="2.4" class="land"/><circle cx="195.2" cy="282.9" r="2.4" class="land"/><circle cx="240.0" cy="192.0" r="2.6" class="land"/><circle cx="249.6" cy="160.0" r="2.6" class="land"/><circle cx="259.2" cy="44.8" r="4" class="land"/><circle cx="268.8" cy="57.6" r="3" class="land"/><path d="M688.0,19.2 Q544.0,169.6 403.2,470.4" class="leg air"/><path d="M403.2,470.4 L419.2,512.0 L432.0,544.0" class="leg car"/><path d="M432.0,544.0 Q496.0,588.8 550.4,585.6" class="leg boat"/><path d="M550.4,585.6 Q598.4,620.8 636.8,614.4" class="leg boat"/><path d="M636.8,614.4 Q528.0,512.0 432.0,544.0" class="leg boat"/><path d="M432.0,544.0 L412.8,563.2" class="leg car"/><path d="M412.8,563.2 Q342.4,441.6 377.6,326.4" class="leg car"/><path d="M377.6,326.4 Q272.0,361.6 192.0,307.2" class="leg live"/><path d="M192.0,307.2 L240.0,192.0 L249.6,160.0 L310.4,67.2" class="leg live"/><path d="M310.4,67.2 Q342.4,185.6 361.6,313.6" class="leg live"/><path d="M361.6,313.6 L377.6,326.4" class="leg live"/><path d="M377.6,326.4 Q419.2,384.0 403.2,470.4" class="leg car"/><circle cx="403.2" cy="470.4" r="3.5" class="pin-air"/><rect x="428.5" y="540.5" width="7" height="7" class="pin-port"/><circle cx="412.8" cy="563.2" r="5" class="pin-stay"/><circle cx="550.4" cy="585.6" r="5" class="pin-stay"/><circle cx="636.8" cy="614.4" r="5" class="pin-stay"/><rect x="374.1" y="322.9" width="7" height="7" class="pin-port"/><path d="M587.0,683.0 L597.0,693.0 M587.0,693.0 L597.0,683.0" class="pin-dive"/><path d="M564.6,775.8 L574.6,785.8 M564.6,785.8 L574.6,775.8" class="pin-dive"/><path d="M187.0,302.2 L197.0,312.2 M187.0,312.2 L197.0,302.2" class="pin-dive"/><path d="M235.0,187.0 L245.0,197.0 M235.0,197.0 L245.0,187.0" class="pin-dive"/><path d="M244.6,155.0 L254.6,165.0 M244.6,165.0 L254.6,155.0" class="pin-dive"/><path d="M305.4,62.2 L315.4,72.2 M305.4,72.2 L315.4,62.2" class="pin-dive"/><path d="M356.6,308.6 L366.6,318.6 M356.6,318.6 L366.6,308.6" class="pin-dive"/><text x="401.6" y="474.4" text-anchor="end" class="lbl b">푸켓 공항</text><text x="424.0" y="536.0" text-anchor="end" class="lbl">라싸다 선착장</text><text x="404.8" y="573.2" text-anchor="end" class="lbl b">찰롱</text><text x="550.4" y="574.6" text-anchor="middle" class="lbl b">피피</text><text x="648.8" y="606.4" text-anchor="start" class="lbl b">꼬란타 · 살라단</text><text x="654.2" y="652.4" text-anchor="start" class="lbl s">Twin Lotus</text><text x="601.0" y="692.0" text-anchor="start" class="lbl">꼬하</text><text x="578.6" y="784.8" text-anchor="start" class="lbl b">힌댕 · 힌무앙</text><text x="368.6" y="330.4" text-anchor="end" class="lbl b">탑라무 승선항</text><text x="183.0" y="311.2" text-anchor="end" class="lbl b">시밀란</text><text x="231.0" y="196.0" text-anchor="end" class="lbl">꼬본</text><text x="240.6" y="164.0" text-anchor="end" class="lbl">꼬타차이</text><text x="319.4" y="71.2" text-anchor="start" class="lbl b">리슐리외 록</text><text x="253.39999999999998" y="52.0" text-anchor="end" class="lbl">수린</text><text x="370.6" y="308.6" text-anchor="start" class="lbl s">분숭 난파선</text><text x="496.0" y="361.6" text-anchor="middle" class="lbl sea">팡응아 만</text><text x="800.0" y="595.2" text-anchor="middle" class="lbl sea2">끄라비</text><text x="22.4" y="832.0" text-anchor="start" class="lbl sea">안다만해</text><line x1="638.1" y1="91.0" x2="573" y2="163" class="lead air"/><g class="call air"><rect x="638.1" y="20" width="217.9" height="71" rx="7"/><text x="676.1" y="44" class="ct">KE677 / KE678</text><text x="649.1" y="63" class="cb">18일 16:45 인천 → 21:25 푸켓</text><text x="649.1" y="82" class="cb">29일 22:55 푸켓 → 06:40 인천</text><g class="chip"><circle cx="659.115" cy="39" r="11" fill="#6f7f7f" stroke="#fff" stroke-width="1.6"/><use href="#ic-air" x="652.4" y="32.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="573" cy="163" r="12.5" fill="#6f7f7f" stroke="#fff" stroke-width="1.6"/><use href="#ic-air" x="565.4" y="155.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="455.0" y1="311.0" x2="402" y2="377" class="lead car"/><g class="call car"><rect x="455.0" y="240" width="216.1" height="71" rx="7"/><text x="493.0" y="264" class="ct">28 · 17:00 하선 예시 → 푸켓</text><text x="466.0" y="283" class="cb">차량으로 나이양 숙소 이동</text><text x="466.0" y="302" class="cb">29 · 20:55 공항 도착</text><g class="chip"><circle cx="476" cy="259" r="11" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="469.3" y="252.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="402" cy="377" r="12.5" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="394.4" y="369.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="445.0" y1="442.0" x2="412" y2="492" class="lead car"/><g class="call car"><rect x="445.0" y="390" width="197.7" height="52" rx="7"/><text x="483.0" y="414" class="ct">18 · 공항 → 푸켓타운</text><text x="456.0" y="433" class="cb">22:30–23:30 · 약 1시간</text><g class="chip"><circle cx="466" cy="409" r="11" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="459.3" y="402.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="412" cy="492" r="12.5" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="404.4" y="484.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="188.7" y1="443.0" x2="368" y2="443" class="lead car"/><g class="call car"><rect x="6.0" y="430" width="182.7" height="71" rx="7"/><text x="44.0" y="454" class="ct">24 · 찰롱 → 탑라무</text><text x="17.0" y="473" class="cb">픽업 시간 선사 확인</text><text x="17.0" y="492" class="cb">22:00 출항 예시</text><g class="chip"><circle cx="27" cy="449" r="11" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="20.3" y="442.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="368" cy="443" r="12.5" fill="#b07a22" stroke="#fff" stroke-width="1.6"/><use href="#ic-car" x="360.4" y="435.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="200.2" y1="345.0" x2="276" y2="340" class="lead live"/><g class="call live"><rect x="6.0" y="345" width="194.2" height="52" rx="7"/><text x="44.0" y="369" class="ct">24 · 리브어보드 승선</text><text x="17.0" y="388" class="cb">22:00 출항 예시</text><g class="chip"><circle cx="27" cy="364" r="11" fill="#6a4fb3" stroke="#fff" stroke-width="1.6"/><use href="#ic-live" x="20.3" y="357.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="276" cy="340" r="12.5" fill="#6a4fb3" stroke="#fff" stroke-width="1.6"/><use href="#ic-live" x="268.4" y="332.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="201.1" y1="122.0" x2="275" y2="122" class="lead live"/><g class="call live"><rect x="6.0" y="70" width="195.1" height="71" rx="7"/><text x="44.0" y="94" class="ct">25–27 · 선상 다이빙</text><text x="17.0" y="113" class="cb">하루 4회 예시</text><text x="17.0" y="132" class="cb">시밀란·꼬본·리슐리외</text><g class="chip"><circle cx="27" cy="89" r="11" fill="#6a4fb3" stroke="#fff" stroke-width="1.6"/><use href="#ic-live" x="20.3" y="82.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="275" cy="122" r="12.5" fill="#6a4fb3" stroke="#fff" stroke-width="1.6"/><use href="#ic-live" x="267.4" y="114.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="600.0" y1="533.0" x2="542" y2="549" class="lead boat"/><g class="call boat"><rect x="600.0" y="462" width="184.3" height="71" rx="7"/><text x="638.0" y="486" class="ct">23 · 꼬란타 → 푸켓</text><text x="611.0" y="505" class="cb">13:00 출발 → 14:30 도착</text><text x="611.0" y="524" class="cb">후보편 · 이후 차로 찰롱</text><g class="chip"><circle cx="621" cy="481" r="11" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="614.3" y="474.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="542" cy="549" r="12.5" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="534.4" y="541.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="470.0" y1="608.0" x2="470" y2="567" class="lead boat"/><g class="call boat"><rect x="330.0" y="608" width="191.4" height="52" rx="7"/><text x="368.0" y="632" class="ct">19 · 푸켓 → 피피</text><text x="341.0" y="651" class="cb">13:00 수속 권장 · 예약 완료</text><g class="chip"><circle cx="351" cy="627" r="11" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="344.3" y="620.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="470" cy="567" r="12.5" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="462.4" y="559.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="553.7" y1="680.0" x2="596" y2="611" class="lead boat"/><g class="call boat"><rect x="370.0" y="680" width="183.7" height="52" rx="7"/><text x="408.0" y="704" class="ct">21 · 피피 → 꼬란타</text><text x="381.0" y="723" class="cb">15:30 → 16:00 · 후보편</text><g class="chip"><circle cx="391" cy="699" r="11" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="384.3" y="692.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="596" cy="611" r="12.5" fill="#1f6fb2" stroke="#fff" stroke-width="1.6"/><use href="#ic-boat" x="588.4" y="603.4" width="15.2" height="15.2" fill="#fff"/></g><line x1="640.0" y1="735.0" x2="636.8" y2="614.4" class="lead dive"/><g class="call dive"><rect x="640.0" y="690" width="212.8" height="71" rx="7"/><text x="678.0" y="714" class="ct">22 · 꼬란타 다이빙</text><text x="651.0" y="733" class="cb">2명 예약 확인 · 코스 미정</text><text x="651.0" y="752" class="cb">픽업·출항·복귀 시각 미정</text><g class="chip"><circle cx="661" cy="709" r="11" fill="#12635d" stroke="#fff" stroke-width="1.6"/><use href="#ic-dive" x="654.3" y="702.3" width="13.4" height="13.4" fill="#fff"/></g></g><g class="chip"><circle cx="582" cy="735" r="12.5" fill="#12635d" stroke="#fff" stroke-width="1.6"/><use href="#ic-dive" x="574.4" y="727.4" width="15.2" height="15.2" fill="#fff"/></g></svg><ol class="maptimes"><li class="air"><b><svg aria-hidden="true"><use href="#ic-air"/></svg>18</b><span>비행 KE677<small>16:45 인천 → 21:25 푸켓</small></span></li><li class="car"><b><svg aria-hidden="true"><use href="#ic-car"/></svg>18</b><span>차량 · 공항 → 푸켓타운 라오텅<small>22:30–23:30 · 약 1시간</small></span></li><li class="boat"><b><svg aria-hidden="true"><use href="#ic-boat"/></svg>19</b><span>배 · 라싸다 → 피피<small>13:00 수속 권장 · 예약 완료</small></span></li><li class="boat"><b><svg aria-hidden="true"><use href="#ic-boat"/></svg>21</b><span>배 · 피피 → 꼬란타<small>15:30 → 16:00 · 후보편</small></span></li><li class="dive"><b><svg aria-hidden="true"><use href="#ic-dive"/></svg>22</b><span>Nice Dive Lanta · 2명 예약 확인<small>힌무앙·힌댕 희망 · 최종 코스와 시각 미정</small></span></li><li class="boat"><b><svg aria-hidden="true"><use href="#ic-boat"/></svg>23</b><span>스피드보트 · 살라단 → 라싸다<small>13:00 → 14:30 (후보편) · 이후 차량으로 찰롱</small></span></li><li class="car"><b><svg aria-hidden="true"><use href="#ic-car"/></svg>24</b><span>차량 · 찰롱 → 탑라무<small>픽업 시간 선사 확인</small></span></li><li class="live"><b><svg aria-hidden="true"><use href="#ic-live"/></svg>24–28</b><span>리브어보드 · 시밀란 → 리슐리외<small>24일 22:00 출항 · 하루 4회 · 28일 17:00 하선 예시</small></span></li><li class="car"><b><svg aria-hidden="true"><use href="#ic-car"/></svg>28</b><span>차량 · 탑라무 → 푸켓 호텔<small>하선 후 저녁</small></span></li><li class="air"><b><svg aria-hidden="true"><use href="#ic-air"/></svg>29</b><span>비행 KE678<small>20:55 공항 도착 목표 · 22:55 푸켓 → 06:40 인천</small></span></li></ol></div><div class="legend"><h2>여정 개략도</h2><ul><li class="air"><i></i><span class="ico"><svg aria-hidden="true"><use href="#ic-air"/></svg></span>비행</li><li class="car"><i></i><span class="ico"><svg aria-hidden="true"><use href="#ic-car"/></svg></span>차량</li><li class="boat"><i></i><span class="ico"><svg aria-hidden="true"><use href="#ic-boat"/></svg></span>배 · 스피드보트</li><li class="dive"><i></i><span class="ico"><svg aria-hidden="true"><use href="#ic-dive"/></svg></span>22일 다이빙 · 최종 코스 미정</li><li class="live"><i></i><span class="ico"><svg aria-hidden="true"><use href="#ic-live"/></svg></span>리브어보드 24–28일</li></ul><p>아이콘은 교통수단, 상자 안 숫자는 12월 날짜, 시간은 현지 기준. "미확정·후보편"은 아직 예약 전이라 바뀔 수 있음.</p><p>○ 숙박 · ■ 선착장 · ✕ 다이빙 포인트. 해안선·거리는 느낌만 살린 그림이라 실제 축척과 다름.</p></div></section>
 <a href="#overview" class="return" id="back" hidden>↑ 날짜 선택</a>
-<footer class="footer"><span>12월 푸켓 여행 · 확정 및 예정 일정</span><span>내용 업데이트 <time datetime="2026-12-14">2026.12.14</time></span></footer></div><div class="toast" role="status" aria-live="polite" id="toast"></div>
+<footer class="footer"><span>12월 푸켓 여행 · 확정 및 예정 일정</span><span>내용 업데이트 <time datetime="2026-12-14">2026.12.14</time></span></footer></div></div><div class="toast" role="status" aria-live="polite" id="toast"></div>
 <script id="trip-data" type="application/json">
 [
  {
@@ -631,7 +777,7 @@ const container=document.getElementById('days');
 for(const d of days){const article=el('article','day');article.id='day-'+d.day;article.dataset.kind=d.kind;article.setAttribute('aria-labelledby','title-'+d.day);const number=el('div','number',String(d.day));number.append(el('small','', '12월 · '+d.week));const card=el('div','card');const header=el('header');const title=el('h3','',d.title);title.id='title-'+d.day;header.append(title,el('span','tag '+d.kind,d.tag));if(d.day>=24&&d.day<=28){card.append(el('p','schedule-note','Seatopia 시밀란–리슐리외 4박 코스의 공개 예시. 실제 출항편·해황에 따라 변경될 수 있어요.'));}const list=el('ul','events');for(const [time,text,note] of d.events){const li=el('li');const copy=el('div');copy.append(el('p','',text));if(note)copy.append(el('small','',note));const [clock,...status]=time.split(' · ');const stamp=el('time','',clock);if(status.length)stamp.append(el('span','time-status',status.join(' · ')));li.append(stamp,copy);list.append(li);}const stay=el('div','stay');stay.append(el('b','','숙박'),el('span','',d.stay));card.append(header,list,stay);article.append(number,card);container.append(article);}
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const kind=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('.day').forEach(day=>{day.hidden=kind!=='all'&&day.dataset.kind!==kind;});}));
 let toastTimer;function message(text){const toast=document.getElementById('toast');toast.textContent=text;clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.textContent='',4500);}
-document.getElementById('share').addEventListener('click',async()=>{if(!/^https?:$/.test(location.protocol)){message('공유 링크는 웹사이트 배포 후 사용할 수 있어요.');return;}const url=location.href.split('#')[0];try{await navigator.clipboard.writeText(url);message('공유 링크를 복사했어요.');}catch{const input=document.getElementById('shareUrl');input.value=url;document.getElementById('copyFallback').hidden=false;input.focus();input.select();}});
+document.getElementById('share').addEventListener('click',async()=>{if(!/^https?:$/.test(location.protocol)){message('공유 링크는 웹사이트 배포 후 사용할 수 있어요.');return;}const url=location.origin+location.pathname;try{await navigator.clipboard.writeText(url);message('공유 링크를 복사했어요.');}catch{const input=document.getElementById('shareUrl');input.value=url;document.getElementById('copyFallback').hidden=false;input.focus();input.select();}});
 // A published source update is picked up after hosting deployment completes.
 let checking=false;async function checkVersion(){if(checking||document.hidden||!/^https?:$/.test(location.protocol))return;checking=true;try{const url=new URL(location.href);url.hash='';url.searchParams.set('_v',Date.now());const response=await fetch(url,{cache:'no-store'});if(!response.ok)return;const doc=new DOMParser().parseFromString(await response.text(),'text/html');const current=document.querySelector('meta[name="trip-version"]').content;const next=doc.querySelector('meta[name="trip-version"]');if(next&&next.content!==current)location.reload();}catch{/* Keep the current itinerary readable while offline. */}finally{checking=false;}}
 setInterval(checkVersion,60000);document.addEventListener('visibilitychange',checkVersion);
@@ -681,12 +827,43 @@ setInterval(checkVersion,60000);document.addEventListener('visibilitychange',che
   [22,'22일 다이빙 전날 방문·픽업 확인','일정','#day-22'],
   [28,'24일 픽업·28일 하선 후 이동 확인','승선','#day-24']
  ];
- const homeDay=now=>Math.floor((+now+9*3600000-Date.UTC(2026,11,18))/86400000)+18;
- function tripDay(now){
-  const korean=homeDay(now);
-  if(korean<=18||korean>30)return korean;
-  return homeDay(new Date(+now-7200000));
+
+// Calendar navigation follows the device. Travel deadlines are absolute instants.
+function tripDay(now){
+ return Math.floor((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2026,11,18))/86400000)+18;
+}
+function tripMode(hash,now){
+ const d=tripDay(now);
+ if(!hash || hash==='#')return d>=18&&d<=30?'today':'plan';
+ if(/^#today(?:-(?:1[89]|2[0-9]|30))?$/.test(hash))return 'today';
+ if(['#places','#tickets','#prep'].includes(hash))return hash.slice(1);
+ if(['#documents','#stays','#boats','#airfare','#dives'].includes(hash))return 'tickets';
+ if(['#packing','#emergency'].includes(hash))return 'prep';
+ return 'plan';
+}
+const moments={
+ 18:[[0,'14:45','인천공항 도착','도착 목표',9,'icn'],[1,'16:45','KE677 인천 출발','항공 일정',9,'icn'],[2,'21:25','푸켓 공항 도착','항공 일정',7,'la']],
+ 19:[[1,'12:30','라싸다 선착장','도착 목표',7,'ras'],[-1,'13:00','페리 탑승 수속','수속 권장',7,'ras']],
+ 21:[[1,'12:00','피피 숙소 체크아웃','체크아웃 시작',7,'phi']],
+ 24:[[0,'12:00','찰롱 숙소 체크아웃','체크아웃 기한',7,'cozy']],
+ 29:[[1,'12:00','나이양 체크아웃','체크아웃 기한',7,'nai'],[3,'20:55','푸켓 공항 도착','도착 목표',7,'hkt'],[4,'22:55','KE678 푸켓 출발','항공 일정',7,'hkt']],
+ 30:[[0,'06:40','인천공항 도착','항공 일정',9,'icn']]
+};
+function nextMoment(day,now){
+ const list=moments[day]||[];
+ for(const [index,time,title,kind,offset,pin] of list){
+  const [hour,minute]=time.split(':').map(Number);
+  const left=Date.UTC(2026,11,day,hour-offset,minute)-now.getTime();
+  if(left>=-59999)return {index,time,title,kind,offset,pin,left};
  }
+ return null;
+}
+function countdown(left){
+ if(left<=0)return '지금';
+ const n=Math.ceil(left/60000);
+ const parts=[Math.floor(n/1440),Math.floor(n%1440/60),n%60];
+ return parts.map((v,i)=>v?v+['일','시간','분'][i]:'').filter(Boolean).join(' ')+' 남음';
+}
  let today=tripDay(new Date()),selected;
  const mainDay=()=>Math.max(18,Math.min(30,today));
  function display(day){
@@ -703,7 +880,8 @@ setInterval(checkVersion,60000);document.addEventListener('visibilitychange',che
   const actions=byId('actions');actions.replaceChildren(link(day+'일 전체 일정 ↓','#day-'+day));
   for(const key of stops)actions.append(pin(key));
   if(places[hotel])actions.append(pin(hotel));
-  if(day===18)actions.append(link('TDAC ↗',tdac));
+  if(day===18)actions.append(link('TDAC ↗',tdac),link('WhatsApp ↗','https://wa.me/66951844844'));
+  actions.append(link('여행 모드 →','#today-'+day));
   if([19,21,23].includes(day))actions.append(link('배편 정보','#ferries'));
   for(const b of byId('dates').children)b.setAttribute('aria-pressed',String(+b.dataset.day===day));
  }
@@ -753,8 +931,7 @@ setInterval(checkVersion,60000);document.addEventListener('visibilitychange',che
   display(mainDay());checks();
  }
  refresh();byId('overview').hidden=false;
- function rollover(){if(tripDay(new Date())!==today)refresh()}
- setInterval(rollover,60000);document.addEventListener('visibilitychange',rollover);
+
  function reveal(hash){
   if(!/^#day-(1[89]|2[0-9]|30)$/.test(hash))return;
   const day=byId(hash.slice(1));if(day.hidden)document.querySelector('[data-filter="all"]').click();
@@ -768,6 +945,274 @@ setInterval(checkVersion,60000);document.addEventListener('visibilitychange',che
  const topLink=byId('back');
  const toggle=()=>{topLink.hidden=window.scrollY<650};
  window.addEventListener('scroll',toggle,{passive:true});toggle();
+ const app=byId('travel'),plan=byId('planPane'),dock=byId('dock');
+ const art=byId('art').innerHTML;
+ const icons={"today":"M3 10 12 3l9 7v10H3z M9 20v-7h6v7","plan":"M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2m-8 3h2","places":"M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15","tickets":"M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3","prep":"M8 5H5a1 1 0 0 0-1 1v15h16V6a1 1 0 0 0-1-1h-3M8 3h8v4H8zM8 14l3 3 5-6","route":"M3 10 21 3l-7 18-3-8z","phone":"M6 3H3C2 13 11 22 21 21v-5l-5-2-3 2-5-5 2-3-2-5z","bed":"M3 5v15m18 0v-7a3 3 0 0 0-3-3h-6v6m-9 0h18M7.5 9a2 2 0 1 1 0 4 2 2 0 1 1 0-4","wave":"M2 12q5 4 10 0t10 0M2 17q5 4 10 0t10 0M7 8a5 5 0 0 1 10 0","pin":"M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 0-6 0 3 3 0 1 0 6 0","chat":"M21 11a9 9 0 0 1-13 8l-5 2 1-6a9 9 0 1 1 17-4M8 11h8","right":"M9 5l7 7-7 7","left":"M15 5l-7 7 7 7","clock":"M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 6v6l4 2","print":"M6 8V3h12v5m-12 9H3V8h18v9h-3M6 14h12v7H6z"};
+ const I=k=>`<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="${icons[k]}"/></svg>`;
+ const nav=[['today','오늘'],['plan','일정표'],['places','지도'],['tickets','예약'],['prep','준비']];
+ const contacts={
+  la:['+66951844844','https://laotengboutique.com/contacts/','66951844844'],
+  phi:['+6675622270','https://www.phiphiatpier.com/contactus'],
+  twin:['+6675607000','https://www.twinlotusresort.com/contact_us/'],
+  cozy:['+6676521663','https://theonecozyphuket.com/contact/','66869595453'],
+  nai:['+6676510032','https://www.lespritresort.com/contact/'],
+  dive:['+66919694262','https://www.nicediveclub.com/en/scuba','66919694262'],
+  ferry:['+6676614135','https://www.andamanwavemaster.com/contact/']
+ };
+ places.icn=['인천 공항','인천국제공항','Incheon International Airport'];
+ const stays=[
+  ['la','12/18–19','푸켓타운','183/19 Phangnga Rd, Talat Yai, Phuket 83000 · 더블룸 1박. 야간 입실 요청 완료 · 숙소 회신 확인.'],
+  ['phi','12/19–21','피피','톤사이 선착장 앞 · 15:00부터 체크인'],
+  ['twin','12/21–23','꼬란타','끌롱다오 해변 · Nice Dive Lanta 픽업 요청'],
+  ['cozy','12/23–24','찰롱','15:00부터 체크인 · 탑라무행 픽업 확인'],
+  ['boat','12/24–28','시밀란','탑라무 승하선 · 실제 출항과 하선 시각은 선사 안내 확인'],
+  ['nai','12/28–29','나이양','14:00부터 체크인 · 다음 날 12:00까지 체크아웃']
+ ];
+ const destinations={18:'la',19:'ras',20:'ton',21:'ton',22:'twin',23:'sal',24:'tap',28:'nai',29:'hkt',30:'icn'};
+ const briefs=[
+  ['푸켓타운','밤 도착','라오텅 야간 체크인','호텔 답변과 셀프 체크인 방법을 확인하세요.'],
+  ['푸켓 → 피피','출항 재확인','라싸다 → 톤사이','예약 완료 · 확인서 13:30 / 전자티켓 13:45'],
+  ['피피','자유 일정','피피섬에서 하루','마야베이 투어 또는 해변에서 휴식'],
+  ['피피 → 꼬란타','후보편','톤사이 → 살라단','15:30 출항 후보 · 예약 여부 확인'],
+  ['꼬란타','픽업 미정','Nice Dive Lanta','2명 예약 · 픽업 시각과 최종 코스 확인'],
+  ['꼬란타 → 찰롱','후보편','살라단 → 라싸다','13:00 출항 후보 · 예약 여부 확인'],
+  ['찰롱 → 탑라무','픽업 미정','Seatopia 승선','찰롱 숙소 픽업 시간과 장소 확인'],
+  ['시밀란','선상 2일차','시밀란 제도','다이빙 4회 예시 · 선상 브리핑 우선'],
+  ['꼬본 · 꼬타차이','선상 3일차','꼬본 · 꼬타차이','다이빙 4회 예시 · 선상 브리핑 우선'],
+  ['수린 · 리슐리외','선상 4일차','리슐리외 록','다이빙 4회 예시 · 선상 브리핑 우선'],
+  ['탑라무 → 나이양','하선 시각 확인','나이양으로 이동','마지막 다이빙과 하선 시각 확인'],
+  ['푸켓 → 인천','기내 1박','인천으로 이동','12/30 한국 시각 06:40 도착 예정'],
+  ['인천','여행 마지막 날','인천 도착 일정','수하물을 찾고 귀가하세요.']
+ ];
+ const button=(label,href,icon='',cls='')=>`<a class="btn ${cls}" href="${href}" ${href.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>${icon?I(icon):''}${label}</a>`;
+ const mapUrl=k=>pin(k).href;
+ const mapButton=k=>button('지도',mapUrl(k),'pin');
+ const route=(key,title='길찾기')=>button(title,'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(places[key][2].startsWith('https:')?places[key][1]+' Thailand':places[key][2])+(places[key][2].includes('place_id:')?'&destination_place_id='+places[key][2].split('place_id:')[1]:''),'route');
+ const call=(k,label='전화')=>button(label,'tel:'+contacts[k][0],'phone');
+ const contact=k=>contacts[k]?call(k)+(contacts[k][2]?button('WhatsApp','https://wa.me/'+contacts[k][2],'chat'):'')+button('공식 안내 ↗',contacts[k][1]):'';
+ const title=(a,b,c='')=>`<div class="heading"><div><h1>${a}</h1><p>${b}</p></div>${c}</div>`;
+ const label=(icon,s)=>`<div class="labelled">${I(icon)}${s}</div>`;
+ const actions=s=>`<div class="rowGroup">${s}</div>`;
+ const hotelName=key=>key==='boat'?'Seatopia 리브어보드':places[key]?.[1];
+ function stayCard(stay,tonight=false){
+  const [key,date,where,info]=stay;
+  return `<section class="spot">${label('bed',(tonight?'숙소 · ':'')+where+' · '+date)}<h2>${hotelName(key)}</h2><p>${info}</p>${actions(key==='boat'?mapButton('tap')+button('승선 정보','#dives'):mapButton(key)+contact(key))}</section>`;
+ }
+ function clock(offset,now){
+  return new Date(+now+offset*3600000).toISOString().slice(11,16);
+ }
+ const modeDay=()=>/^#today-\d+$/.test(location.hash)?Number(location.hash.slice(-2)):Math.min(30,Math.max(18,tripDay(new Date())));
+ const changingDay=(d,dir)=>d+dir<18||d+dir>30?`<span class="edge">${I(dir>0?'right':'left')}</span>`:`<a href="#today-${d+dir}" aria-label="${d+dir}일 보기">${I(dir>0?'right':'left')}</a>`;
+ function todayView(now){
+  const n=modeDay(),d=days[n-18],g=guide[n-18],brief=briefs[n-18],local=tripDay(now);
+  const moment=nextMoment(n,now),preview=n!==local;
+  minuteKey=n+'/'+(moment?.time||'-')+'/'+local;
+  const when=preview?(n>local?'미리보기':'지난 일정'):'오늘';
+  const tag=moment?moment.kind:brief[1];
+  const dest=moment?.pin||destinations[n];
+  const more=n===18?button('WhatsApp','https://wa.me/'+contacts.la[2],'chat'):n===19?call('ferry','선사 전화'):n===22?call('dive','다이브숍'):button('예약 정보',n>=24&&n<=28?'#dives':n===21||n===23?'#boats':'#tickets','tickets');
+  const stay=stays.find(s=>s[0]===g[3]);
+  const next=n===30?null:days[n-17];
+  const itinerary=d.events.map(([stamp,event,note],index)=>{
+   const [time,...marks]=stamp.split(' · ');
+   const current=moment?.index===index;
+   return `<li class="${current?'next':''}"><time>${time}<small>${marks.join(' · ')}</small></time><div><strong>${event}</strong>${note?`<p>${note}</p>`:''}</div></li>`;
+  }).join('');
+  const h=moment?`<div class="bigTime">${moment.time} <small>${moment.offset===9?'한국':'태국'} 시각</small></div><p id="counter">${countdown(moment.left)}</p>`:`<p>${brief[3]}</p>`;
+  return `<div class="navDay"><div class="selector">${changingDay(n,-1)}<strong>12월 ${n}일 (${d.week})</strong>${changingDay(n,1)}</div><div class="timepair" id="clocks"><b>푸켓 ${clock(7,now)}</b>서울 ${clock(9,now)}</div></div>
+   <section class="heroTravel">${art}<div class="kicker"><span class="sun">${when} · DAY ${n-17}</span>${tag}</div>
+   <h1>${moment?.title||brief[2]}</h1>${h}</section>
+   <div class="controls">${dest?route(dest,places[dest][0]+' 길찾기'):button('선상 일정','#daily','plan')}${button('바우처','#documents','tickets')}${more}</div>
+   <div class="memo"><b>${brief[0]} · ${g[1]}</b>${g[2]} ${n===18?'<a href="'+tdac+'" target="_blank" rel="noopener noreferrer">TDAC ↗</a>':n===19||n===21||n===23?'<a href="#boats">배편 확인</a>':''}</div>
+   <div class="rows"><section class="box" id="daily"><div class="panelHead"><h2>하루 일정</h2><a href="#day-${n}">일정표에서 보기 ↗</a></div><ol class="lineup">${itinerary}</ol></section>
+   <div class="stack">${stay?stayCard(stay,true):''}
+   ${next?`<section class="box tomorrow">${label('plan','다음 날 · 12월 '+next.day+'일')}<div class="panelHead"><h3>${next.title}</h3><a href="#today-${n+1}" aria-label="${n+1}일 미리보기">${I('right')}</a></div><p>${guide[n-17][1]}</p></section>`:''}
+   </div></div>`;
+ }
+ function copyBlock(id){
+  const node=byId(id).cloneNode(true);
+  node.removeAttribute('id');node.removeAttribute('aria-labelledby');
+  for(const child of node.querySelectorAll('[id]'))child.removeAttribute('id');
+  return node.outerHTML;
+ }
+ function placesView(){
+  const groups=[['숙소',['la','phi','twin','cozy','nai']],['선착장 · 공항',['ras','ton','sal','tap','hkt','icn']]];
+  const list=groups.map(([name,keys])=>`<section class="box"><h2>${name}</h2>${keys.map(k=>{
+   const stay=stays.find(s=>s[0]===k);
+   return `<div class="bookRow"><b>${places[k][1]||places[k][0]+' 선착장'}</b><small>${stay?stay[1]+' · '+stay[2]:({ras:'12/19 출발 · 12/23 도착 후보',ton:'12/19 도착 · 12/21 출발 후보',sal:'12/21 도착 · 12/23 출발 후보',tap:'12/24 승선 · 12/28 하선',hkt:'HKT · 12/18 도착 · 12/29 출발',icn:'ICN · 터미널은 항공권 확인'})[k]}</small>${actions(mapButton(k)+route(k)+(stay?call(k):''))}</div>`;
+  }).join('')}</section>`).join('');
+  return title('여행 지도','숙소와 선착장까지 현재 위치에서 길찾기')+`<div class="miniJump"><a href="#route-map">전체 동선 지도 ↗</a>${button('Google 지도 ↗','https://www.google.com/maps/')}</div><div class="gridList">${list}</div>
+  <section class="box">${label('wave','다이빙 포인트')}<p>실제 포인트와 순서는 선상 브리핑을 확인하세요.</p>${actions(['Koh Haa','Hin Daeng','Koh Bon','Richelieu Rock','Similan Islands'].map((k,i)=>button(['꼬하','힌댕','꼬본','리슐리외 록','시밀란'][i],'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(k+' Thailand'),'pin')).join(''))}</section>`;
+ }
+ function bookingView(){
+  return title('예약과 바우처','숙소 6곳 예약 완료 · 배편 1건 확정')+`<div class="miniJump"><a href="#documents">바우처</a><a href="#airfare">항공</a><a href="#boats">배편</a><a href="#stays">숙소</a><a href="#dives">다이빙</a></div>
+   <div class="stack">
+   <section class="box" id="documents"><div class="panelHead"><h2>내 바우처</h2><label class="btn upload">＋ 파일 추가<input id="attach" aria-label="바우처 추가" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" multiple></label></div>
+   <p>PDF나 사진을 선택하면 이 기기의 현재 브라우저에만 저장돼요. 공유 링크에는 포함되지 않아요.</p><div id="files" aria-live="polite"></div><small class="muted">공용 기기에서는 저장하지 마세요. 브라우저 데이터가 지워지면 파일도 사라지니 원본은 따로 보관하세요.</small></section>
+   <section class="box" id="airfare">${label('tickets','항공 · 각 공항 현지 시각')}<h2>대한항공 일반석</h2>
+    <div class="bookRow"><small>12/18 금 · KE677</small><b>16:45 인천 → 21:25 푸켓</b></div>
+    <div class="bookRow"><small>12/29 화 · KE678 · 다음 날 도착</small><b>22:55 푸켓 → 06:40 인천</b></div>
+    <p>1인당 기본 위탁 1개 23kg · 기내 가방과 개인 소지품 합계 10kg. 항공권의 개별 조건을 확인하세요.</p>
+    ${actions(button('수하물 안내 ↗','https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage')+button('기내 수하물 ↗','https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage'))}</section>
+   <div id="boats">${copyBlock('ferries')}<section class="box"><h3>19일 · Andaman Wave Master</h3><p>푸켓 사무소에 출항 시각과 수속 장소를 확인하세요.</p>${actions(contact('ferry'))}</section></div>
+   <section id="stays"><h2>숙박 · 육상 7박과 선상 4박</h2><div class="gridList">${stays.map(s=>stayCard(s)).join('')}</div></section>
+   <section id="dives"><h2>다이빙</h2><div class="gridList"><section class="box"><h3>12/22 · Nice Dive Lanta</h3><p>2명 예약 · 안전서류 제출 완료. 전날 방문, 트윈 로터스 픽업과 최종 코스는 확인이 필요해요.</p>${actions(contact('dive')+button('상세 일정','#day-22'))}</section>
+   <section class="box"><h3>12/24–28 · Seatopia</h3><p>4박 예약 · 찰롱 숙소 픽업, 마지막 다이빙 시간, 나이양 드롭을 확인하세요. 다이빙 시간은 예시예요.</p>${actions(button('승선일','#today-24')+button('하선일','#today-28')+mapButton('tap'))}</section></div></section>
+   </div>`;
+ }
+ function prepView(){
+  return title('여행 준비','완료 표시와 바우처는 현재 브라우저에만 저장돼요.')+`<div class="stack">
+  <section class="box" id="emergency">${label('phone','태국 긴급 연락처')}${actions(button('관광경찰 1155','tel:1155','phone')+button('응급의료 1669','tel:1669','phone'))}</section>
+  <section class="box" id="packing"><div class="panelHead"><h2>체크리스트</h2><span class="status booked" id="progress"></span></div><div id="prepTasks"></div></section>
+  <section class="box"><h2>오프라인으로 보기</h2><p id="offlineInfo"></p><p>저장 후 전체 일정, 연락처와 동선 그림은 인터넷 없이도 열 수 있어요. 길찾기, 외부 링크와 메시지 전송에는 연결이 필요해요.</p>
+  <details class="install"><summary>휴대폰 홈 화면에 추가하기</summary><p>iPhone은 Safari에서 공유 → 홈 화면에 추가, Android는 Chrome 메뉴에서 홈 화면에 추가 또는 앱 설치를 선택하세요.</p><p>추가한 앱을 인터넷에 연결한 채 한 번 열어 저장 상태를 확인하세요. 앱과 브라우저의 저장 공간이 다를 수 있어요.</p></details></section></div>${copyBlock('preparation')}`;
+ }
+ const extra=['여권 · 항공권 · 보험 증서','호텔 확인서와 페리 전자티켓 저장','충전기 · 보조배터리 · 어댑터','eSIM 또는 로밍 · 오프라인 지도','다이빙 자격증 · 로그북 · 마스크','다이브 컴퓨터 · 충전기 · 방수팩'];
+ function prepChecks(){
+  const list=byId('prepTasks');
+  const update=()=>byId('progress').textContent=list.querySelectorAll('input:checked').length+' / '+list.children.length+' 완료';
+  [...tasks,...extra.map(t=>[30,t])].forEach(([,name,act,url],i)=>{
+   const row=el('div','task'),box=el('input'),lbl=el('label'),key='phuket-202612-check-'+i;
+   box.type='checkbox';try{box.checked=localStorage.getItem(key)==='1'}catch{}
+   box.onchange=()=>{try{localStorage.setItem(key,box.checked?'1':'0')}catch{message('이 기기에 저장할 수 없어요.')}update();checks()};
+   lbl.append(box,el('span','',name));row.append(lbl);
+   if(url)row.append(link(act,url==='#ferries'?'#boats':url));list.append(row);
+  });update();
+ }
+ // IndexedDB is only consulted on the reservation tab. No file is sent anywhere.
+ let dbReady,objectUrls=[];
+ function openWallet(){
+  if(!dbReady)dbReady=new Promise((resolve,reject)=>{
+   const q=indexedDB.open('phuket-trip-dec26',1);
+   q.onupgradeneeded=()=>q.result.createObjectStore('docs',{autoIncrement:true});
+   q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error);
+  });
+  return dbReady;
+ }
+ async function walletTask(fn){
+  const db=await openWallet();
+  return new Promise((resolve,reject)=>{
+   const tx=db.transaction('docs','readwrite');
+   tx.oncomplete=()=>resolve();tx.onabort=tx.onerror=()=>reject(tx.error);
+   fn(tx.objectStore('docs'));
+  });
+ }
+ function clearUrls(){objectUrls.forEach(url=>URL.revokeObjectURL(url));objectUrls=[]}
+ async function wallet(){
+  const out=byId('files'),input=byId('attach');
+  const fail=()=>{out.textContent='보관함을 사용할 수 없어요. 브라우저의 저장 공간과 권한을 확인하세요.'};
+  input.onchange=async()=>{
+   const files=Array.from(input.files);input.value='';
+   if(!files.length)return;
+   if(files.some(f=>!['application/pdf','image/jpeg','image/png','image/webp'].includes(f.type)||f.size>20*1024*1024)){
+    message('20MB 이하의 PDF, JPEG, PNG, WebP만 선택하세요.');return;
+   }
+   try{await walletTask(s=>files.forEach(f=>s.add({label:f.name,file:f})));if(out.isConnected)wallet()}catch{fail()}
+  };
+  try{
+   const db=await openWallet();
+   if(!out.isConnected)return;
+   clearUrls();out.replaceChildren();
+   const q=db.transaction('docs').objectStore('docs').openCursor();
+   q.onerror=fail;
+   q.onsuccess=()=>{
+    if(!out.isConnected)return;
+    const c=q.result;
+    if(!c){if(!out.children.length)out.append(el('p','fine','저장한 바우처가 없어요.'));return}
+    const {file,label}=c.value,id=c.key,src=URL.createObjectURL(file);objectUrls.push(src);
+    const row=el('div','localDoc'),a=link(label+' ↗',src),remove=el('button','','삭제');
+    remove.setAttribute('aria-label',label+' 삭제');remove.onclick=async()=>{
+     if(!confirm('이 브라우저에서 '+label+' 파일을 삭제할까요?'))return;
+     try{await walletTask(s=>s.delete(id));if(out.isConnected)wallet()}catch{fail()}
+    };
+    row.append(a,remove);out.append(row);c.continue();
+   };
+  }catch{fail()}
+ }
+ let ready=false,problem=false,currentView='',minuteKey='';
+ function updateStatus(){
+  const status=byId('sync'),detail=byId('offlineInfo');
+  const text=ready?(navigator.onLine?'오프라인 준비 완료':'오프라인'):(problem?'오프라인 저장 불가':'저장 확인 중');
+  if(status){status.textContent=text;status.classList.toggle('warn',!ready)}
+  if(detail)detail.textContent=ready?'이 브라우저에 여행 일정이 저장됐어요.':problem?'이 브라우저에서는 오프라인 저장을 확인할 수 없어요. 인터넷에 연결한 상태로 이용하세요.':'오프라인 저장 상태를 확인하고 있어요.';
+ }
+ async function install(){
+  try{
+   if(!('serviceWorker' in navigator))throw Error();
+   const reg=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
+   const check=async()=>{
+    const cache=await caches.open('phuket-trip-2026-v4');
+    ready=Boolean(await cache.match(new URL('./',location.href).href));problem=!ready;updateStatus();
+   };
+   if(reg.active)await check();
+   navigator.serviceWorker.addEventListener('controllerchange',()=>check().catch(()=>{}));
+   if(reg.installing)reg.installing.addEventListener('statechange',e=>{if(e.target.state==='redundant'&&!ready){problem=true;updateStatus()}});
+   await navigator.serviceWorker.ready;await check();
+  }catch{problem=true;updateStatus()}
+ }
+ function routeNow(scroll=true){
+  const now=new Date(),hash=location.hash;
+  currentView=tripMode(hash,now);
+  const isPlan=currentView==='plan',isFirst=tripDay(now)<18;
+  document.body.dataset.mode=currentView;
+  plan.hidden=!isPlan;app.hidden=isPlan;
+  clearUrls();
+  const launchText=isFirst?'여행 모드 미리보기':tripDay(now)>30?'여행 다시 보기':'오늘의 여행 열기';
+  byId('startText').textContent=launchText;
+  byId('startNote').textContent=isFirst?'12월 18일부터 현지 날짜에 맞춰 자동 전환':'이동 시간 · 숙소 · 길찾기';
+  for(const a of dock.querySelectorAll('a')){
+   if(a.hash==='#'+currentView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+  if(isPlan){
+   app.replaceChildren();checks();reveal(hash);
+   if(hash==='#plan'){display(mainDay());document.querySelector('[data-filter="all"]').click()}
+  }else{
+   const content=({today:()=>todayView(now),tickets:bookingView,places:placesView,prep:prepView})[currentView]();
+   app.innerHTML=`<header class="appHead"><a class="brandmark" href="#today">${I('wave')}푸켓 트립</a><span id="sync" role="status"></span></header><main>${content}</main>`;
+   if(currentView==='tickets')wallet();
+   if(currentView==='prep')prepChecks();
+   if(currentView==='today'){
+    const go=app.querySelector('a[href="#daily"]');
+    if(go)go.onclick=e=>{e.preventDefault();byId('daily').scrollIntoView()};
+   }
+   updateStatus();
+  }
+  if(scroll){
+   const target=hash&&byId(hash.slice(1));
+   if(target&&(app.hidden?plan:app).contains(target))target.scrollIntoView({behavior:'instant'});
+   else window.scrollTo({top:0,behavior:'instant'});
+  }
+  toggle();
+ }
+ function tick(){
+  const now=new Date(),d=tripDay(now);
+  if(d!==today){
+   refresh();
+   if(!location.hash||location.hash==='#today'||currentView==='plan'||currentView==='today')routeNow(!location.hash||location.hash==='#today');
+   return;
+  }
+  if(currentView!=='today')return;
+  const n=modeDay(),m=nextMoment(n,now);
+  const key=n+'/'+(m?.time||'-')+'/'+d;
+  if(minuteKey!==key){minuteKey=key;routeNow(false);return}
+  const counter=byId('counter');if(counter&&m)counter.textContent=countdown(m.left);
+  const clockEl=byId('clocks');
+  const html=`<b>푸켓 ${clock(7,now)}</b>서울 ${clock(9,now)}`;
+  if(clockEl&&clockEl.innerHTML!==html)clockEl.innerHTML=html;
+ }
+ byId('printAll').onclick=()=>window.print();
+ dock.innerHTML='<div>'+nav.map(([id,name])=>`<a href="#${id}">${I(id)}${name}</a>`).join('')+'</div>';
+ byId('switcher').insertAdjacentHTML('afterbegin',art);
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.defaultPrevented){e.preventDefault();routeNow()}
+ });
+ window.addEventListener('hashchange',()=>routeNow());
+ window.addEventListener('online',updateStatus);window.addEventListener('offline',updateStatus);
+ window.addEventListener('pageshow',tick);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+ window.addEventListener('focus',tick);setInterval(tick,10000);
+ routeNow();install();
 })();
 </script>
 </body>

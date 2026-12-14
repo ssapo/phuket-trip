@@ -1,0 +1,25 @@
+{
+  "name": "푸켓 트립 · 2026년 12월",
+  "short_name": "푸켓 트립",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#063b46",
+  "icons": [
+    {
+      "src": "wave-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "wave-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
